@@ -1,0 +1,20 @@
+# Backend
+backend/node_modules/
+backend/data/notes.json
+backend/.env
+backend/package-lock.json
+
+# Frontend
+frontend/assets/
+*.log
+.DS_Store
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
